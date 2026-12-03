@@ -205,3 +205,23 @@ textarea { resize: vertical; }
 .row-item { flex-wrap: wrap; }
 .row-item input[aria-label="Value"] { flex: 1 1 140px; }
 .preview-table td:last-child { white-space: normal; }
+
+/* Mobile (phone) layout */
+@media (max-width:640px){
+ .header-inner{flex-wrap:wrap;gap:8px 16px;padding-top:8px;padding-bottom:8px}
+ .nav{flex:1 1 100%;order:3;overflow-x:auto}
+ .nav a{white-space:nowrap}
+ .header-user{margin-left:auto}
+ .card,fieldset{min-width:0}
+ fieldset{max-width:100%}
+ .inline-form{flex-wrap:wrap}
+ .inline-form input{width:auto;flex:1 1 160px}
+ .page-head{flex-wrap:wrap}
+ .card{padding:18px}
+ table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .btn{min-height:42px}
+ input,select,textarea{font-size:16px}
+ pre,.code{overflow-x:auto;max-width:100%}
+ aside,form,.stack-lg,.stack,.scroll{min-width:0;max-width:100%}
+ .scroll{overflow-x:auto}
+}
