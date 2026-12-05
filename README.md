@@ -69,6 +69,8 @@ Run the tests:
 php artisan test
 ```
 
+GitHub Actions runs the same suite on every push and pull request (`.github/workflows/tests.yml`).
+
 ## Using flags in PHP
 
 ```php
